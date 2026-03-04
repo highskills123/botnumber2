@@ -1,0 +1,6 @@
+ccxt==4.4.92
+pandas==2.2.2
+numpy==1.26.4
+pyyaml==6.0.2
+scikit-learn==1.5.1
+joblib==1.4.2
